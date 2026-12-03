@@ -2,6 +2,8 @@
 
 Code release for **"Probe-Guided Gradient Balancing for Multimodal Learning"**, accepted at NeurIPS 2026 (poster).
 
+[Read the paper on arXiv](https://arxiv.org/html/2611.02651v1)
+
 PGGB is a method for balanced multimodal learning that amplifies weaker modalities while preserving stronger ones, composing naturally with existing throttling techniques such as OGM-GE.
 
 ## Method overview
